@@ -1,5 +1,7 @@
 # Serial IP Cores: Async FIFO, UART, SPI
 
+![serial-ip-cores-verilog technical overview](docs/figure.jpg)
+
 Reusable Verilog-2001 peripheral blocks, each with a self-checking testbench.
 
 | Core | Features | Testbench |
